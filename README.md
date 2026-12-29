@@ -65,12 +65,15 @@ An AI-powered career guidance and job discovery platform designed to help users 
 Tech: MERN Stack, JavaScript, AI.
 
 ---
-
 ### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dikshasasane12&show_icons=true&hide_border=true&theme=default)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dikshasasane12&show_icons=true&theme=transparent&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dikshasasane12&layout=compact&hide_border=true&theme=default)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dikshasasane12&layout=compact&theme=transparent&hide_border=true)
+
+### 🔥 GitHub Contributions
+
+![GitHub Activity](https://github-readme-streak-stats.herokuapp.com/?user=Dikshasasane12&theme=transparent&hide_border=true)
 
 ---
 
